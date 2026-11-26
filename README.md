@@ -28,28 +28,12 @@ and builds a model that predicts the price per m².
 
 ## How to run
 
-**Option 1 – on your computer**
-
-1. Install Python 3.10 or newer.
-2. Download or clone this repository, and keep all files in the same folder.
-3. Install the libraries:
-   ```
-   pip install -r requirements.txt
-   ```
-4. Open the notebook:
-   ```
-   jupyter notebook Riyadh_RealEstate_Project.ipynb
-   ```
-5. Run all cells: **Kernel → Restart & Run All**.
-
-**Option 2 – Google Colab (no installation)**
+**I used – Google Colab (no installation)**
 
 1. Open <https://colab.research.google.com> and upload `Riyadh_RealEstate_Project.ipynb`.
 2. Upload `riyadh_city_2018_2023.csv` using the **Files** panel on the left.
 3. Click **Runtime → Run all**.
 
-The random seed is fixed (`random_state=1000`), so the results are the same every time the notebook is run.
-Tested with Python 3.13, pandas 3.0, statsmodels 0.15, scikit-learn 1.9 and matplotlib 3.11.
 
 ## Methods
 
