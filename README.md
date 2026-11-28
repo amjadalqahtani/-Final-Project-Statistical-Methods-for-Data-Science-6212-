@@ -59,5 +59,5 @@ or age; and the results apply to Riyadh city between 2018 and 2023 only.
 
 ## Use of AI tools
 
-An AI assistant (Claude, by Anthropic) was used to help write some and simplify the Python code, and draft explanations.
+An AI assistant (Claude, by Anthropic) was used to help write and simplify parts of the Python code, draft explanations, and help to develop appropriate hypotheses.
 
